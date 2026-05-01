@@ -1,0 +1,6 @@
+main_payment_type,total_orders,total_revenue
+credit_card,76504,12623817.56
+boleto,19784,2842240.29
+voucher,1621,162091.39
+debit_card,1528,215260.54
+not_defined,3,0.0
