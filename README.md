@@ -42,6 +42,16 @@ The dataset includes multiple related tables covering:
 9. Which states should be prioritized operationally?
 10. What actions could improve revenue and customer satisfaction?
 
+## SQL Analysis
+In addition to the Python workflow, this project includes SQL queries to calculate key business KPIs, analyze category performance, compare state-level operations, and measure the relationship between late delivery and customer satisfaction.
+
+SQL files included:
+- `01_create_tables.sql`
+- `02_kpi_queries.sql`
+- `03_category_analysis.sql`
+- `04_state_analysis.sql`
+- `05_delivery_review_analysis.sql`
+
 ## Tools Used
 - Python
 - pandas
