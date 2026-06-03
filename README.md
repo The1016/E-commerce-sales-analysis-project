@@ -93,6 +93,7 @@ SQL files included:
 
 ## Visual Preview
 
+
 ### Average Review Score: On-Time vs Late Delivery
 ![Average Review Score: On-Time vs Late Delivery](images/review_score_on_time_vs_late.png)
 
@@ -102,6 +103,17 @@ SQL files included:
 ### Operational Priority States by Late Delivery Rate
 ![Operational Priority States by Late Delivery Rate](images/operational_priority_states_late_delivery.png)
 
+
+## Power BI Dashboard Preview
+
+### Executive Overview
+![Executive Overview](images/powerbi_executive_overview.png)
+
+### Category & Regional Performance
+![Category & Regional Performance](images/powerbi_category_regional.png)
+
+### Delivery & Customer Experience
+![Delivery & Customer Experience](images/powerbi_delivery_experience.png)
 
 ## Project Structure
 ```text
